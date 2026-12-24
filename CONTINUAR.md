@@ -22,8 +22,8 @@ Imagens: `assets/foto` comida real CC BY 2.0 (créditos em Ajustes) e `f-*` por 
 ## Estado (24/12/2026)
 - No ar: tema preto padrão (claro é opção em Ajustes), relógio digital, foto de homem na academia (`homem.webp`) no Início e na primeira tela do cadastro, anéis de progresso, menu Início/Nutrição/Flash AI/Treino/Perfil, cartões, Perfil completo com antes e depois. Supino fora da biblioteca e dos treinos (dados mantidos para históricos antigos).
 - Fotos de `assets/gente` prontas, conferidas e publicadas. Não há etapa obrigatória aberta: seguir o próximo pedido da dona.
-- Fotos `assets/foto/f-*.webp` (frutas e lanches) e `gente/homem.webp` foram criadas por IA com RealVisXL Lightning em diffusers: Euler trailing, 4 ou 5 passos, unet bfloat16, VAE float32, 2 a 5 min cada.
-- Falta (ideias para polir): pratos que ainda usam o desenho 3D (c3, c4, c7, c8, t3, t4, n5 e alguns almoços e jantares); testar no celular dela.
+- Fotos `assets/foto/f-*.webp` (frutas, lanches e pratos) e `gente/homem.webp` foram criadas por IA com RealVisXL Lightning em diffusers: Euler trailing, 4 ou 5 passos, unet bfloat16, VAE float32, 2 a 5 min cada.
+- Falta (ideias para polir): frango com mandioca, cuscuz com queijo e batata-doce com ovo dividem foto com prato parecido; testar no celular dela.
 - Aguardando a dona: CRN, foto e contato da nutricionista; revisão profissional; pagamento; relógios e e-mails. Falta testar em aparelho físico, voz, microfone e IA ao vivo.
 
 ## Testar
