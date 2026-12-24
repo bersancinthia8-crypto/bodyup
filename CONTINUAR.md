@@ -20,9 +20,8 @@ Imagens: `assets/foto` comida real CC BY 2.0 (créditos em Ajustes), `assets/pra
 - Receita adaptada nunca usa foto. Contraste 4,5, alvos de 44px, largura mínima 360, claro e escuro, movimento reduzido. Sem emoji, sem travessão nos textos.
 
 ## Estado (24/12/2026)
-- No ar: `1798085774-ed33` (Diário, antes e depois guiado, cores por área, fotos de comida).
-- Feito e não publicado: tema claro padrão, relógio digital, menu Início/Nutrição/Flash AI/Treino/Perfil, sem rosto do técnico, tudo em cartões, Perfil completo, foto no topo do Treino.
-- Falta: fotos de `assets/gente` (gerador em `ferramentas/fotos`, uns 2 min cada), conferir mãos e rostos, testar, publicar.
+- No ar: tema claro padrão, relógio digital, foto de pessoa no fundo do Início, anéis de progresso, menu Início/Nutrição/Flash AI/Treino/Perfil, cartões, Perfil completo com antes e depois. Supino fora da biblioteca e dos treinos (dados mantidos para históricos antigos).
+- Falta: trocar as imagens provisórias em `assets/gente` (agua, caminhada, futebol, natacao, perfil, refeicao, sono) pelas fotos geradas, conferir mãos e rostos, publicar. Gerador em `ferramentas/fotos`.
 - Aguardando a dona: CRN, foto e contato da nutricionista; revisão profissional; pagamento; relógios e e-mails. Falta testar em aparelho físico, voz, microfone e IA ao vivo.
 
 ## Testar
