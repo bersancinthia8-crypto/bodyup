@@ -21,7 +21,8 @@ Imagens: `assets/foto` comida real CC BY 2.0 (créditos em Ajustes), `assets/pra
 
 ## Estado (24/12/2026)
 - No ar: tema claro padrão, relógio digital, foto de pessoa no fundo do Início, anéis de progresso, menu Início/Nutrição/Flash AI/Treino/Perfil, cartões, Perfil completo com antes e depois. Supino fora da biblioteca e dos treinos (dados mantidos para históricos antigos).
-- Falta: trocar as imagens provisórias em `assets/gente` (agua, caminhada, futebol, natacao, perfil, refeicao, sono) pelas fotos geradas, conferir mãos e rostos, publicar. Gerador em `ferramentas/fotos`.
+- Fotos de `assets/gente` prontas, conferidas e publicadas. Não há etapa obrigatória aberta: seguir o próximo pedido da dona.
+- Falta (ideias para polir): miniaturas dos exercícios ainda têm fundo escuro no tema claro; 13 receitas sem foto real; testar no celular dela.
 - Aguardando a dona: CRN, foto e contato da nutricionista; revisão profissional; pagamento; relógios e e-mails. Falta testar em aparelho físico, voz, microfone e IA ao vivo.
 
 ## Testar
