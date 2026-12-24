@@ -1,0 +1,11 @@
+const{chromium}=require('playwright'),fs=require('fs');(async()=>{const b=await chromium.launch({args:['--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist']});const p=await b.newPage();p.on('pageerror',e=>console.log('ERR',e.message));await p.goto('http://localhost:8123/stage.html');await p.waitForFunction('window.ready');
+const job=process.argv[2],part=+process.argv[3],of=+process.argv[4];const L=(await p.evaluate(async job=>{const{SETS}=await import('/app/js/sets.js'),{EXK}=await import('/app/js/exercises.js'),{RECIPES}=await import('/app/js/data.js');return job==='sport'?Object.keys(SETS).filter(k=>k==='danca').flatMap(k=>['m','f'].map(x=>k+'-'+x)):job==='ex'?EXK:job==='prato'?RECIPES.map(r=>r.id):['c:parado','c:oi','c:pensando','c:falando','c:comemorando','c:alongando','c:descansando','c:explicando','c:rosto','g:frente','g:perfil','g:costas','a:frente','a:figura']},job)).filter((_,i)=>i%of===part);
+for(const n of L){const u=await p.evaluate(async([job,n])=>{const{EX}=await import('/app/js/exercises.js'),{RECIPES}=await import('/app/js/data.js'),{MUS}=await import('/app/js/muscles.js');
+ if(job==='sport'){const[k,sex]=n.split('-');return stage.still({kind:'sport',sport:k,sex,tone:sex==='m'?1:0},240,320,({corrida:.3,futebol:1.1,basquete:1.4,natacao:.9,volei:1.2,danca:3.4}[k]||1.6))}
+ if(job==='ex'){const e=EX[n];return stage.still({kind:'human',look:'anatomia',yaw:e.v,h:(e.h||2)*(e.low?1.05:1),w:e.low?2.2:0,y:e.y??.9,tick:a=>{a.frame(n,e.low?.55:.85);a.A.light(MUS[n][0])}},192,192,1)}
+ if(job==='prato'){const r=RECIPES.find(r=>r.id===n);return stage.still({kind:'food',id:r.id,v:r.v,it:r.it},200,200,1)}
+ const[a,b]=n.split(':');if(a==='c')return b==='rosto'?stage.still({kind:'coach',ac:'#FF7138',bs:'#15190F',state:'oi',h:.44,y:1.63,yaw:-.12},120,120,2.2):stage.still({kind:'coach',ac:'#FF7138',bs:'#15190F',state:b},220,280,2.2);
+ if(a==='g')return stage.still({kind:'human',look:'treino',yaw:{frente:0,perfil:1.57,costas:3.14}[b],tick:x=>x.stand(1)},160,220,1);
+ return stage.still({kind:'human',look:b==='figura'?'figura':'anatomia',yaw:.35,tick:x=>{x.stand(1);if(b!=='figura')x.A.light(['peito','quadriceps'])}},240,320,1)},[job,n]);
+ fs.writeFileSync(`raw/${job}_${n.replace(':','_')}.png`,Buffer.from(u.split(',')[1],'base64'))}
+await b.close()})()

@@ -1,0 +1,29 @@
+# BodyUp: ponto de retomada
+
+Responder em pt-BR, curto. A dona do projeto quer gastar pouco crédito. Este repositório é PÚBLICO: nada de dados pessoais, senhas ou chaves aqui.
+
+## Regra de sessão
+Com o contexto perto de 50%: atualizar este arquivo, commit e push na `main`, resumir em poucas linhas e continuar em uma sessão nova com este repositório.
+
+## Publicação
+Artefato público `BodyUp`, slug `37a803ac-0947-4faa-8bc3-07e280c3a048`. Conferir a versão com `get_artifact` e publicar com `publish_files` (patch, `shared_live:"public"`, `artifact_title:"BodyUp"`), só os arquivos alterados. Última versão no ar: ver "Estado". Não enviar `CONTINUAR.md`, `CLAUDE.md`, `README.md` nem `ferramentas/`.
+CSP: scripts só de jsdelivr/cdnjs/unpkg, imagens próprias. A página roda em iframe, sem câmera direta (usar input de arquivo).
+
+## Como é feito
+ES modules sem build, three 0.170.0 por importmap. `core.js` (rotas, X telas, A ações, IN entradas, F formulários), `home.js`, `food.js`, `train.js`, `me.js`, `photos.js` (antes e depois, foto do perfil), `onboarding.js`, `engine.js` (cálculos), `scene3d.js` (`stage.mount`), `fotos-comida.js`.
+Imagens: `assets/foto` comida real CC BY 2.0 (créditos em Ajustes), `assets/prato` 3D, `assets/gente` pessoas fictícias criadas por IA, `assets/sport`, `assets/ex`.
+
+## Regras
+- Não mudar chaves de dados (`bodyup1`, `bodyup-ses`, `bodyup-ob`, `bodyup-fotos`, `data/users/{uid}/estado`); só campos novos opcionais.
+- Fotos de corpo só para adultos e só no aparelho. Menores sem peso, calorias ou fotos.
+- Não inventar foto, CRN, contato ou agenda da nutricionista Cinthia Bersan (usar CB). Sem contador falso, sem imagem de pessoa real sem autorização, sem copiar outras marcas.
+- Receita adaptada nunca usa foto. Contraste 4,5, alvos de 44px, largura mínima 360, claro e escuro, movimento reduzido. Sem emoji, sem travessão nos textos.
+
+## Estado (24/12/2026)
+- No ar: `1798085774-ed33` (Diário, antes e depois guiado, cores por área, fotos de comida).
+- Feito e não publicado: tema claro padrão, relógio digital, menu Início/Nutrição/Flash AI/Treino/Perfil, sem rosto do técnico, tudo em cartões, Perfil completo, foto no topo do Treino.
+- Falta: fotos de `assets/gente` (gerador em `ferramentas/fotos`, uns 2 min cada), conferir mãos e rostos, testar, publicar.
+- Aguardando a dona: CRN, foto e contato da nutricionista; revisão profissional; pagamento; relógios e e-mails. Falta testar em aparelho físico, voz, microfone e IA ao vivo.
+
+## Testar
+`node ferramentas/srv.mjs` (porta 8123) e `node ferramentas/c.cjs 390 claro inicio,perfil`. Os caminhos no topo dos scripts podem precisar de ajuste; o three local vem de `npm i three@0.170.0`.
