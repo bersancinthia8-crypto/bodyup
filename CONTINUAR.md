@@ -20,7 +20,7 @@ Imagens: `assets/foto` comida real CC BY 2.0 (créditos em Ajustes), `assets/pra
 - Receita adaptada nunca usa foto. Contraste 4,5, alvos de 44px, largura mínima 360, claro e escuro, movimento reduzido. Sem emoji, sem travessão nos textos.
 
 ## Estado (24/12/2026)
-- No ar: tema claro padrão, relógio digital, foto de pessoa no fundo do Início, anéis de progresso, menu Início/Nutrição/Flash AI/Treino/Perfil, cartões, Perfil completo com antes e depois. Supino fora da biblioteca e dos treinos (dados mantidos para históricos antigos).
+- No ar: tema preto padrão (claro é opção em Ajustes), relógio digital, foto de homem com barra (`musculacao.webp`) no Início e na primeira tela do cadastro, anéis de progresso, menu Início/Nutrição/Flash AI/Treino/Perfil, cartões, Perfil completo com antes e depois. Supino fora da biblioteca e dos treinos (dados mantidos para históricos antigos).
 - Fotos de `assets/gente` prontas, conferidas e publicadas. Não há etapa obrigatória aberta: seguir o próximo pedido da dona.
 - Falta (ideias para polir): miniaturas dos exercícios ainda têm fundo escuro no tema claro; 13 receitas sem foto real; testar no celular dela.
 - Aguardando a dona: CRN, foto e contato da nutricionista; revisão profissional; pagamento; relógios e e-mails. Falta testar em aparelho físico, voz, microfone e IA ao vivo.

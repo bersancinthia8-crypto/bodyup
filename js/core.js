@@ -35,7 +35,7 @@ export const line=(h,g)=>{const v=h.map(x=>x.kg),a=Math.min(...v,g||1e3)-1,b=Mat
 const TAB={nutricao:'nutricao',refeicao:'nutricao',receita:'nutricao',compras:'nutricao',geladeira:'nutricao',restaurante:'nutricao',perfilcomida:'nutricao',semana:'nutricao',alimento:'nutricao',flash:'flash',treino:'treino',biblioteca:'treino',exercicio:'treino',calendario:'treino',anatomia:'treino',perfil:'perfil',ajustes:'perfil',planos:'perfil',nutri:'perfil',loja:'perfil',corpo:'perfil',conquistas:'perfil',relatorio:'perfil',transformacao:'perfil',foto:'perfil'},FULL=['sessao','resumo'];
 const nav=()=>{const t=TAB[route]||'inicio';return`<div class="nv"><nav aria-label="Principal">${[['inicio','Início','home'],['nutricao','Nutrição','fork'],['flash','Flash AI','chat'],['treino','Treino','halter'],['perfil','Perfil','user']].map(([r,n,i])=>`<button class="${t===r?'on':''}" data-a="tab" data-v="${r}" ${t===r?'aria-current="page"':''}>${ic(i,24)}${n}</button>`).join('')}</nav><button class="plus" data-a="reg" aria-label="Registrar">${ic('plus',28)}</button></div>`};
 export function render(full){
-  document.documentElement.dataset.tab=route==='agua'?'agua':!S.prof||route==='questionario'?'cad':TAB[route]||'inicio';document.documentElement.dataset.app=S.theme==='escuro'?'escuro':'claro';
+  document.documentElement.dataset.tab=route==='agua'?'agua':!S.prof||route==='questionario'?'cad':TAB[route]||'inicio';document.documentElement.dataset.app=S.theme==='claro'?'claro':'escuro';
   if(!S.prof||route==='questionario'){OBR.render(app,full);return}
   let s=X[route]||X[route='inicio'];if(['refeicao','receita','exercicio'].includes(route)&&!arg)s=X[route='inicio'];if(s.guard&&!s.guard())s=X[route=s.to];
   const keepY=document.querySelector('.ses .pn')?.scrollTop;
