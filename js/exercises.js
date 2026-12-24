@@ -41,4 +41,4 @@ export const EX={
  mobilidade:{n:'Alongamento lateral',g:'Mobilidade',lv:1,eq:[],t:30,v:-.15,s:2,r:0,d:15,h:2.4,y:1.02,f:[S({ua:[.3,1,.05],fa:[-.12,1,0]}),S({spine:[0,0,-.22],chest:[0,0,-.24],ua:[.3,1,.05],fa:[-.12,1,0],uaL:[.75,.8,.05],faL:[.75,.6,0],uaR:[.2,1,.05],faR:[.7,.7,0]})],
   how:['Em pé, eleve os braços.','Incline o tronco para um lado.','Respire, volte e troque o lado.'],br:'Respire fundo e devagar.',care:'Alongue sem dor e sem pressa.',alt:'joelho'}
 };
-export const EXK=Object.keys(EX);
+export const EXK=Object.keys(EX).filter(k=>k!=='supino');

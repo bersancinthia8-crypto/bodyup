@@ -20,3 +20,6 @@ export const logo=(s=32)=>`<svg width="${s}" height="${s}" viewBox="0 0 110 110"
 // Foto 3D do prato. Receita adaptada é desenhada na hora pelo palco, com os ingredientes trocados.
 export const thumbKey=r=>r.id+JSON.stringify(r.it.map(x=>x[0]));export const thumbs=new Map(),pend=new Map();
 export const plate=(r,c='')=>{const k=thumbKey(r),u=r.adapt?thumbs.get(k):pratoDe(r.id);if(!u)pend.set(k,r);return u?`<img class="plate ${c}" src="${u}" alt="" loading="lazy">`:`<span class="plate wait ${c}" data-th="${esc(k)}">${ic('fork',24)}</span>`};
+
+// Anel de progresso
+export const ring=(k,s,w,h='',c='var(--c)')=>{const r=(s-w)/2,C=2*Math.PI*r,v=Math.max(0,Math.min(1,k||0));return`<span class="anel" style="width:${s}px;height:${s}px"><svg viewBox="0 0 ${s} ${s}" aria-hidden="true"><circle cx="${s/2}" cy="${s/2}" r="${r}" fill="none" stroke="${c}" stroke-opacity=".22" stroke-width="${w}"/>${v?`<circle cx="${s/2}" cy="${s/2}" r="${r}" fill="none" stroke="${c}" stroke-width="${w}" stroke-linecap="round" stroke-dasharray="${C*v} ${C}" transform="rotate(-90 ${s/2} ${s/2})"/>`:''}</svg><span>${h}</span></span>`};
